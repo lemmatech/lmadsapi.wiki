@@ -36,6 +36,19 @@ Where the query parameters pid, aid are generated while you register an adunit i
 | `ip`          | String  | End device IP ||
 | `dlat`,`dlon` | Double  | device location parameters latitude and longitude | |
 
+
 **Recommended**
 
+| Name          | Type    | Description                  | Default Value  |
+|---------------|---------|------------------------------|----------------|
+| `ifa` / `dpidsha`/ `dpidmd` | String| Any or all of Device Identifiers|  |
+| `osv`         | String  | OS Version                   | |
+| `vh`          | Integer | video height                 | |
+| `vw`          | Integer | video width                  | |
+
+
 **Optional**
+
+| Name          | Type    | Description                  | Default Value  |
+|---------------|---------|------------------------------|----------------|
+| `iploc`       | String| comma separated lat,lon        |  |
