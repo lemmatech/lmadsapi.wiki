@@ -16,3 +16,10 @@ In this phase we will focus on if both the systems are able to track the ads bei
 ### 1.Integration
 **Test Endpoint: http://testads.lemmamedia.com/lmads?**
 
+Example GET URL to make ads request to our platform: http://testads.lemmamedia.com/lmads?pid=1&aid=1010&at=3
+
+Where the query parameters pid, aid are generated while you register an adunit in our platform
+
+* `pid` :the partner identifier unique to each partner
+* `aid` :the specific adtag in case of RTB display / mobile requests. 
+     In case of outdoor screen it represent the specific screen
