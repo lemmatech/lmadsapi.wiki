@@ -1,0 +1,18 @@
+Welcome to the lmadsapi wiki!
+
+# LMADS API integration guide
+
+## Getting started guide
+Getting started with the lmadsapi is very simple. The following section will let you quickly start using the lemma ads platform. 
+
+Integration can be done in three phases:
+* **Integration Phase:** Use our test end point to try our ad samples and make changes in you system so that you can parse our responses and render them in your end user device; After this phase you system is ready for making calls to our platform and able to parse our responses
+
+* **Test Phase:** Use our live end point to start with limited ad requests and match the numbers
+In this phase we will focus on if both the systems are able to track the ads being displayed on end user devices 
+
+* **Live Phase:** If the above phase passes then we are good to go live with the agreed SLA and traffic
+
+### 1.Integration
+**Test Endpoint: http://testads.lemmamedia.com/lmads?**
+
