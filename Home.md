@@ -60,7 +60,7 @@ Where the query parameters pid, aid are generated while you register an adunit i
 
 **NO ADS Response**
 
-In case of no ads or some error you will receive empty response with status code 204
+In case of no ads or some error you will receive empty http response with http status code 204
 
 **Ad Response**
 
